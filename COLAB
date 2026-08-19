@@ -1,0 +1,7 @@
+Host colab
+  User root
+  ProxyCommand colab ssh --proxy-mode -s colab
+  StrictHostKeyChecking no
+  UserKnownHostsFile /dev/null
+  RequestTTY yes
+  RemoteCommand cd /content 2>/dev/null; exec bash -l
